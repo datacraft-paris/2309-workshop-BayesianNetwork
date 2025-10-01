@@ -1,4 +1,9 @@
-# 2306-Charon-BayesianNetwork
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+# RÉSEAUX BAYÉSIENS POUR LA PRÉDICTION AVEC PYAGRUM - 2023/09/05
 
 A repo to gather every piece of work for the workshop.
 
@@ -7,14 +12,14 @@ A repo to gather every piece of work for the workshop.
 Welcome to the Bayesian Networks Workshop GitHub repository! This repository contains materials for a comprehensive course on Bayesian Networks, including lecture notes, exercises, and a real-world case study. Whether you're new to Bayesian Networks or looking to deepen your understanding, this course is designed to help you master this powerful probabilistic modeling technique thanks to a Python library: [pyAgrum](https://agrum.gitlab.io/).
 
 ### Table of Contents
-- Introduction
-- Course Content
-- Getting Started
-- Course Structure
-- Exercises
-- Real-World Case Study
-- Contributing
-- License
+- [**Introduction**](#introduction)
+- [**Course Content**](#course-content)
+- [**Getting Started**](#getting-started)
+- [**Course Structure**](#course-structure)
+- [**Exercises**](#exercises)
+- [**Real-World Case Study**](#real-world-case-study)
+- [**Contributing**](#contributing)
+- [**License**](#license)
 
 ### Introduction
 Bayesian Networks are a fundamental tool in the field of probabilistic graphical models. They are used to represent and reason about uncertain knowledge and are applied in various domains, including machine learning, artificial intelligence, and decision support systems. This course aims to provide you with a solid foundation in Bayesian Networks and equip you with practical skills to apply them to real-world problems.
